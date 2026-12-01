@@ -56,7 +56,7 @@ My work has mainly involved JavaScript, REST services, AWS Lambda and SQL, while
 
 **Cloud, data & tools**
 
-<img src="https://skillicons.dev/icons?i=aws,mysql,postgres,docker,git,github,postman,vscode,kafka" alt="AWS, databases, Docker, Git, GitHub, Postman and VS Code" />
+<img src="https://skillicons.dev/icons?i=aws,mysql,postgres,docker,git,github,postman,vscode" alt="AWS, databases, Docker, Git, GitHub, Postman and VS Code" />
 
 </div>
 
