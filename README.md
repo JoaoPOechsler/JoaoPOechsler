@@ -73,15 +73,6 @@ An automotive data and performance dashboard concept, exploring OBD-II telemetry
 `Java` `Quarkus` `OBD-II`
 
 </td>
-<td width="50%" valign="top">
-
-### Integration Lab
-
-A space for experiments with backend services, API integrations, automation and reliable data exchange between systems.
-
-`JavaScript` `Node.js` `REST APIs`
-
-</td>
 </tr>
 </table>
 
