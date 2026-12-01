@@ -96,6 +96,4 @@ An automotive data and performance dashboard concept, exploring OBD-II telemetry
 
 **Connect · Create · Innovate**
 
-<sub>Inspired by the golden age of desktop computing — Ubuntu, Windows XP, glossy interfaces and the early web.</sub>
-
 </div>
