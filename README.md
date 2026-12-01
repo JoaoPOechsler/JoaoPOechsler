@@ -4,7 +4,7 @@
 
 # João Pedro Oechsler
 
-### Software Developer · Backend · API Integrations
+### Fullstack Developer · Backend · API Integrations
 
 `Building connections between systems` · `Automating workflows` · `Exploring technology`
 
@@ -15,7 +15,7 @@
 
 ---
 
-## 🖥️ About me / Sobre mim
+## 🖥️ Sobre mim / About me
 
 <table>
 <tr>
@@ -50,11 +50,11 @@ My work has mainly involved JavaScript, REST services, AWS Lambda and SQL, while
 
 **Languages & backend**
 
-<img src="https://skillicons.dev/icons?i=java,js,nodejs,quarkus" alt="Java, JavaScript, Node.js and Quarkus" />
+<img src="https://skillicons.dev/icons?i=java,php,js,nodejs" alt="Java, JavaScript, Node.js" />
 
 **Cloud, data & tools**
 
-<img src="https://skillicons.dev/icons?i=aws,mysql,postgres,docker,git,github,postman,vscode" alt="AWS, databases, Docker, Git, GitHub, Postman and VS Code" />
+<img src="https://skillicons.dev/icons?i=aws,mysql,postgres,docker,git,github,postman,vscode,kafka" alt="AWS, databases, Docker, Git, GitHub, Postman and VS Code" />
 
 </div>
 
@@ -79,10 +79,11 @@ An automotive data and performance dashboard concept, exploring OBD-II telemetry
 ## 📊 GitHub overview
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=JoaoPOechsler&show_icons=true&hide_border=true&bg_color=101B35&title_color=79E8FF&icon_color=9B8CFF&text_color=D7E9FF&include_all_commits=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoPOechsler&layout=compact&hide_border=true&bg_color=101B35&title_color=79E8FF&text_color=D7E9FF" alt="Most used languages" />
-
+  <img
+    width="100%"
+    src="./github-metrics.svg"
+    alt="GitHub Metrics"
+  />
 </div>
 
 ---
