@@ -48,9 +48,9 @@ My work has mainly involved JavaScript, REST services, AWS Lambda and SQL, while
 
 <div align="center">
 
-**Languages & backend**
+**Languages**
 
-<img src="https://skillicons.dev/icons?i=java,php,js,nodejs" alt="Java, JavaScript, Node.js" />
+<img src="https://skillicons.dev/icons?i=java,php,js,nodejs" alt="Java, PHP, JavaScript, Node.js" />
 
 **Cloud, data & tools**
 
@@ -80,8 +80,8 @@ An automotive data and performance dashboard concept, exploring OBD-II telemetry
 
 <div align="center">
   <img
-    width="100%"
     src="./github-metrics.svg"
+    width="480"
     alt="GitHub Metrics"
   />
 </div>
