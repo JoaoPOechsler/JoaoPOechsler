@@ -3,6 +3,7 @@
 <div align="center">
   <img src="./assets/profile-terminal.png" width="100%" alt="João Pedro Oechsler - Fullstack Developer"/>
 </div>
+
 # João Pedro Oechsler
 
 ### Fullstack Developer · Backend · API Integrations
