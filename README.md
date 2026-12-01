@@ -1,7 +1,8 @@
 <div align="center">
 
-<img src="./assets/digital-dreamscape.png" width="100%" alt="Ubuntu and Windows XP inspired digital desktop" />
-
+<div align="center">
+  <img src="./assets/profile-terminal.png" width="100%" alt="João Pedro Oechsler - Fullstack Developer"/>
+</div>
 # João Pedro Oechsler
 
 ### Fullstack Developer · Backend · API Integrations

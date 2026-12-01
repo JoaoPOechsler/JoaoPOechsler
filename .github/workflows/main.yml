@@ -22,7 +22,7 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           user: JoaoPOechsler
           filename: github-metrics.svg
-          template: classic
+          template: terminal
           base: header, activity
           config_display: regular
           config_padding: 0, 0
